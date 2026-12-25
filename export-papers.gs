@@ -33,7 +33,7 @@ var FOLDERS = {
 
 // Set to true to make every exported PDF viewable by anyone with its link.
 // Leave it false if you only want people you have already shared the folders with.
-var MAKE_PUBLIC = false;
+var MAKE_PUBLIC = true;
 
 function exportPapers() {
   var rows = [];
